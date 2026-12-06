@@ -1,0 +1,14 @@
+{
+  "name": "酒呑童子の生息地｜関西はしご酒ガイド",
+  "short_name": "酒呑童子の生息地",
+  "description": "関西のはしご酒ガイド。コスパ抜群の立ち飲み・居酒屋203店を掲載。",
+  "start_url": "/shutendoji/",
+  "scope": "/shutendoji/",
+  "display": "standalone",
+  "background_color": "#FFF7E0",
+  "theme_color": "#F59E0B",
+  "icons": [
+    { "src": "/shutendoji/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/shutendoji/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

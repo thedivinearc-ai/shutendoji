@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>酒呑童子の生息地 ヘルプ</title>
+<meta name="description" content="「酒呑童子の生息地」の使い方を案内するヘルプページです。エリアの選び方、店の探し方、バッジの意味、「ここ行こッ！」ボタンの使い方をまとめました。" />
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X2K08H0X0K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X2K08H0X0K');
+</script>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "zl69q4dzjo");
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --bg:#fff6d8;
+    --bg-dot:rgba(255,170,0,.16);
+    --card:#ffffff;
+    --ink:#3a2a1c;
+    --ink-soft:#6b5847;
+    --line:#ffb020;
+    --line-soft:#ffd88a;
+    --amber:#ff8a00;
+    --amber-deep:#e56f00;
+    --gold:#ffc81f;
+    --red:#e23b2e;
+    --teal:#0e9b8a;
+    --pink:#ef5d8f;
+    --shadow:0 4px 0 rgba(230,140,0,.18), 0 14px 28px rgba(120,70,0,.08);
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#241a10;
+      --bg-dot:rgba(255,180,0,.10);
+      --card:#332619;
+      --ink:#fff3d6;
+      --ink-soft:#d8c3a5;
+      --line:#c47d12;
+      --line-soft:#6b4a1e;
+      --shadow:0 4px 0 rgba(0,0,0,.25), 0 14px 28px rgba(0,0,0,.35);
+      color-scheme:dark;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"M PLUS Rounded 1c", system-ui, -apple-system, "Hiragino Maru Gothic ProN", sans-serif;
+    color:var(--ink);
+    background-color:var(--bg);
+    background-image:
+      radial-gradient(circle, var(--bg-dot) 3px, transparent 3.5px),
+      radial-gradient(circle, rgba(255,255,255,.55) 2px, transparent 2.5px);
+    background-size:56px 56px, 34px 34px;
+    background-position:0 0, 14px 18px;
+    line-height:1.75;
+    -webkit-text-size-adjust:100%;
+  }
+  a{color:inherit}
+  .wrap{max-width:780px;margin:0 auto;padding:20px 16px 56px}
+
+  /* ---------- hero ---------- */
+  .hero{padding:14px 2px 6px;text-align:left}
+  .stickers{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .sticker{
+    display:inline-flex;align-items:center;gap:6px;
+    font-weight:800;font-size:.82rem;line-height:1;
+    padding:9px 13px;border-radius:999px;
+    border:2px solid #fff;
+    box-shadow:0 2px 0 rgba(120,70,0,.22);
+  }
+  .sticker.beer{background:var(--gold);color:#5a3800;transform:rotate(-1.6deg)}
+  .sticker.pop{background:var(--amber);color:#fff;transform:rotate(1.2deg)}
+  .sticker.red{background:var(--red);color:#fff;transform:rotate(-.8deg)}
+  h1{
+    margin:0;font-size:clamp(1.75rem,6.2vw,2.5rem);font-weight:800;line-height:1.3;letter-spacing:.01em;
+  }
+  h1 .accent{color:var(--amber-deep)}
+  @media (prefers-color-scheme: dark){ h1 .accent{color:var(--gold)} }
+  .lead{margin:12px 0 0;font-size:1rem;font-weight:500;color:var(--ink-soft)}
+  .lead strong{color:var(--ink)}
+  .howto-note{
+    margin-top:16px;background:var(--card);border:2px solid var(--line);border-radius:18px;
+    padding:12px 16px;font-size:.92rem;font-weight:500;box-shadow:var(--shadow);
+    display:flex;gap:10px;align-items:flex-start;
+  }
+  .howto-note .dot{
+    flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--gold);
+    display:grid;place-items:center;font-weight:800;color:#5a3800;font-size:.95rem;margin-top:2px;
+  }
+
+  /* ---------- toc ---------- */
+  .toc{
+    margin-top:22px;background:var(--card);border:2px solid var(--line);border-radius:22px;
+    padding:16px 18px 10px;box-shadow:var(--shadow);
+  }
+  .toc h2{margin:0 0 8px;font-size:.95rem;font-weight:800}
+  .toc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 16px}
+  .toc li a{
+    display:flex;align-items:center;gap:8px;min-height:40px;padding:6px 2px;
+    text-decoration:none;font-weight:700;font-size:.93rem;border-radius:10px;
+  }
+  .toc li a:active{background:rgba(255,170,0,.15)}
+  .toc .num{
+    flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--amber);color:#fff;
+    display:grid;place-items:center;font-size:.8rem;font-weight:800;
+  }
+  @media (max-width:560px){ .toc ul{grid-template-columns:1fr} }
+
+  /* ---------- sections ---------- */
+  section.card{
+    margin-top:20px;background:var(--card);border:2px solid var(--line);border-radius:24px;
+    padding:22px 20px 20px;box-shadow:var(--shadow);
+    scroll-margin-top:16px;
+  }
+  .sec-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+  .sec-num{
+    flex:0 0 auto;width:42px;height:42px;border-radius:14px;background:var(--gold);
+    border:2px solid #fff;box-shadow:0 2px 0 rgba(120,70,0,.25);
+    display:grid;place-items:center;font-weight:800;font-size:1.1rem;color:#5a3800;
+    transform:rotate(-3deg);
+  }
+  section.card h2{margin:0;font-size:1.28rem;font-weight:800;line-height:1.4;flex:1;min-width:0;overflow-wrap:anywhere}
+  @media (max-width:480px){ section.card h2{font-size:1.12rem} section.card{padding:20px 16px 18px} }
+  section.card p{margin:8px 0;font-size:.98rem}
+  section.card p:first-of-type{margin-top:0}
+  .soft{color:var(--ink-soft);font-size:.9rem}
+
+  /* demo bits */
+  .demo{
+    margin-top:14px;border:2px dashed var(--line-soft);border-radius:16px;
+    padding:14px;background:rgba(255,200,40,.07);
+  }
+  .demo-label{font-size:.78rem;font-weight:800;color:var(--amber-deep);letter-spacing:.06em;margin-bottom:8px}
+  @media (prefers-color-scheme: dark){ .demo-label{color:var(--gold)} }
+  .pills{display:flex;flex-wrap:wrap;gap:8px}
+  .pill{
+    display:inline-flex;align-items:center;min-height:38px;padding:7px 16px;border-radius:999px;
+    background:var(--card);border:2px solid var(--line);font-weight:800;font-size:.92rem;
+  }
+  .pill.on{background:var(--amber);border-color:var(--amber);color:#fff;box-shadow:0 3px 0 rgba(180,90,0,.35)}
+  .arrow-note{margin-top:10px;font-size:.9rem;font-weight:700}
+  .fake-search{
+    display:flex;align-items:center;gap:8px;background:var(--card);
+    border:2px solid var(--line);border-radius:999px;padding:10px 16px;
+    color:var(--ink-soft);font-size:.93rem;font-weight:500;
+  }
+  .fake-search svg{flex:0 0 auto}
+
+  /* badges */
+  .badge-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+  .flag{
+    display:inline-flex;align-items:center;gap:6px;min-height:38px;
+    padding:7px 15px;border-radius:10px;font-weight:800;font-size:.95rem;color:#fff;
+    border:2px dashed rgba(255,255,255,.85);outline:2px solid transparent;
+    box-shadow:0 3px 0 rgba(120,70,0,.22);
+  }
+  .flag.osusume{background:var(--red);transform:rotate(-1.4deg)}
+  .flag.itta{background:var(--teal);transform:rotate(1deg)}
+  .flag.ikitai{background:var(--pink);transform:rotate(-.7deg)}
+  .order-flow{
+    margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;
+    font-weight:800;font-size:.92rem;
+  }
+  .order-flow .step{background:rgba(255,200,40,.18);border:2px solid var(--line-soft);border-radius:999px;padding:6px 14px}
+  .order-flow .arr{color:var(--amber-deep);font-weight:800}
+  @media (prefers-color-scheme: dark){ .order-flow .arr{color:var(--gold)} }
+
+  /* feature callout */
+  .callout{
+    margin-top:14px;border-radius:16px;padding:14px 16px;
+    background:linear-gradient(135deg, rgba(255,200,31,.28), rgba(255,138,0,.16));
+    border:2px solid var(--line-soft);font-size:.95rem;
+  }
+  .callout strong{font-weight:800}
+
+  .share-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .share-chip{
+    display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 16px;border-radius:999px;
+    font-weight:800;font-size:.92rem;background:var(--card);border:2px solid var(--line);
+  }
+  .share-chip .swatch{width:12px;height:12px;border-radius:4px;flex:0 0 auto}
+  .big-btn-demo{
+    display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;
+    background:var(--red);color:#fff;font-weight:800;font-size:1.02rem;
+    border:2px solid #fff;box-shadow:0 4px 0 rgba(150,30,20,.35);
+  }
+
+  .link-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .link-chip{
+    display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:9px 16px;border-radius:12px;
+    background:var(--card);border:2px solid var(--line);font-weight:800;font-size:.93rem;
+  }
+
+  /* caution */
+  section.caution{border-color:#f0a49e}
+  section.caution .sec-num{background:#ffd9d4;color:#8c1d12;transform:rotate(3deg)}
+  section.caution h2{color:var(--red)}
+  section.caution ul{margin:6px 0 0;padding-left:1.2em}
+  section.caution li{margin:6px 0;font-size:.97rem}
+  section.caution li::marker{color:var(--red)}
+
+  /* back */
+  .back-area{margin-top:30px;text-align:center}
+  .back-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    min-height:56px;padding:14px 30px;border-radius:999px;
+    background:var(--amber);color:#fff;text-decoration:none;
+    font-weight:800;font-size:1.08rem;line-height:1.3;
+    border:3px solid #fff;box-shadow:0 5px 0 rgba(180,90,0,.4), 0 14px 24px rgba(120,70,0,.18);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .back-btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(180,90,0,.4)}
+  .back-sub{margin-top:10px;font-size:.88rem;color:var(--ink-soft);font-weight:500}
+
+  footer{margin-top:36px;text-align:center}
+  .updated{
+    display:inline-block;font-size:.85rem;font-weight:700;color:var(--ink-soft);
+    background:var(--card);border:2px solid var(--line-soft);border-radius:999px;padding:7px 16px;
+  }
+  footer p{margin:12px 0 0;font-size:.85rem;color:var(--ink-soft)}
+
+  /* ---------- muse intro block ---------- */
+  .muse-block{
+    background:var(--card);border:2px solid var(--line);border-radius:22px;
+    padding:18px 20px 16px;box-shadow:var(--shadow);margin-bottom:6px;
+  }
+  .muse-block .muse-tag{
+    display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:.78rem;line-height:1;
+    padding:7px 12px;border-radius:999px;background:var(--gold);color:#5a3800;
+    border:2px solid #fff;box-shadow:0 2px 0 rgba(120,70,0,.22);transform:rotate(-1.2deg);margin-bottom:10px;
+  }
+  .muse-block h2{margin:0;font-size:1.18rem;font-weight:800;line-height:1.45}
+  .muse-block p{margin:8px 0 0;font-size:.95rem;font-weight:500;color:var(--ink-soft)}
+  .muse-block p.muse-desc{font-size:.9rem}
+  .muse-block p strong{color:var(--ink)}
+  .muse-link{
+    display:inline-flex;align-items:center;gap:8px;margin-top:12px;min-height:44px;padding:10px 18px;
+    border-radius:999px;background:var(--amber);color:#fff;text-decoration:none;font-weight:800;font-size:.95rem;
+    border:2px solid #fff;box-shadow:0 3px 0 rgba(180,90,0,.35);
+  }
+  .muse-invite{margin-top:14px;border-top:2px dashed var(--line-soft);padding-top:12px}
+  .muse-invite p{margin:0;font-weight:800;color:var(--ink);font-size:.97rem}
+  .muse-invite-code{
+    display:block;margin-top:8px;padding:10px 14px;border-radius:12px;text-align:center;
+    background:rgba(255,200,40,.14);border:2px dashed var(--line);font-weight:800;font-size:1rem;letter-spacing:.04em;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="muse-block">
+    <span class="muse-tag">✦ Muse 紹介</span>
+    <h2>バイブコーディングサイトです（AIが手動で作っています）</h2>
+    <p class="muse-desc">バイブコーディング＝作りたいものを言葉で伝えるだけで、AIがサイトやアプリを形にしてくれる新しい作り方</p>
+    <p>このサイトは、AIエージェント『Muse』が作っています。</p>
+    <a class="muse-link" href="https://note.com/all_do_it_lab">作り方・活用の読み物はこちら（note）</a>
+    <div class="muse-invite">
+      <p>招待コードで始めると10億トークン貰えるよ！（10週間分の容量）</p>
+      <!-- MUSE_INVITE_CODE -->
+      <span class="muse-invite-code">招待コード：WXIZEJ ／ 5PX8WJ（どちらを使ってもOK）</span>
+      <p>今なら無料で作れます（2026年12月4日3時時点）</p>
+      <a class="muse-link" href="https://muse.ai">Museを始める（無料）</a>
+      <p class="muse-desc">招待コードは登録後48時間以内に入力してください。アプリは『設定＞Redeem token』、Webは muse.ai の『設定＞一般＞使用量＞招待コードを使う』から入力できます</p>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="stickers" aria-hidden="true">
+      <span class="sticker beer">🍺 使い方ガイド</span>
+      <span class="sticker pop">関西はしご酒ガイド</span>
+      <span class="sticker red">ヘルプ</span>
+    </div>
+    <h1>酒呑童子の生息地 <span class="accent">ヘルプ</span></h1>
+    <p class="lead">このページは、はしご酒ガイド<strong>「酒呑童子の生息地」の使い方</strong>をまとめた案内ページです。エリアの選び方から、友だちを店に誘う「ここ行こッ！」ボタンまで、順番に説明します。</p>
+    <div class="howto-note">
+      <span class="dot" aria-hidden="true">!</span>
+      <span>スマホではこのページを読みながら、本体を同じ画面で開いて使うのがおすすめ。パソコンでは、本体とこのヘルプを<strong>2画面で並べて</strong>開くと、見比べながら操作できて便利です。</span>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="ヘルプの目次">
+    <h2>もくじ</h2>
+    <ul>
+      <li><a href="#area"><span class="num">1</span>エリアの選び方</a></li>
+      <li><a href="#search"><span class="num">2</span>店の探し方</a></li>
+      <li><a href="#badge"><span class="num">3</span>バッジの意味</a></li>
+      <li><a href="#osusume"><span class="num">4</span>おすすめ特集</a></li>
+      <li><a href="#kokoiko"><span class="num">5</span>ここ行こッ！ボタン</a></li>
+      <li><a href="#detail"><span class="num">6</span>店の詳しい情報</a></li>
+      <li><a href="#caution"><span class="num">7</span>行く前に</a></li>
+    </ul>
+  </nav>
+
+  <section class="card" id="area">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">1</span><h2>エリアの選び方</h2></div>
+    <p>まずは、飲みに行きたい<strong>エリアのボタン</strong>を押してください。そのエリアの店一覧が表示されます。</p>
+    <p>梅田、天満、難波、神戸三宮など、エリアごとに店をまとめています。「今日はどの辺で飲む？」が決まったら、そのエリアからどうぞ。</p>
+    <div class="demo" aria-hidden="true">
+      <div class="demo-label">ボタンのイメージ</div>
+      <div class="pills">
+        <span class="pill">梅田</span>
+        <span class="pill on">天満</span>
+        <span class="pill">難波</span>
+        <span class="pill">十三</span>
+        <span class="pill">神戸三宮</span>
+      </div>
+      <p class="arrow-note">→ 押したエリア（例：天満）の店一覧に切り替わります</p>
+    </div>
+  </section>
+
+  <section class="card" id="search">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">2</span><h2>店の探し方</h2></div>
+    <p>各エリアには<strong>検索ボックス</strong>があります。店名はもちろん、「生ビール」「せんべろ」「立ち飲み」のようなメニューやキーワードでも探せます。</p>
+    <p>エリアを選んでから検索するのがコツです。気分や予算に合わせて絞り込んでみてください。</p>
+    <div class="demo" aria-hidden="true">
+      <div class="demo-label">検索ボックスのイメージ</div>
+      <div class="fake-search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+        <span>エリア内で店名・メニュー検索</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="badge">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">3</span><h2>バッジの意味</h2></div>
+    <p>店のカードについている<strong>「行った」「おすすめ」「行きたい」</strong>は、編集長・酒呑童子が付けた目印です。</p>
+    <div class="badge-row" aria-hidden="true">
+      <span class="flag osusume">おすすめ</span>
+      <span class="flag itta">行った</span>
+      <span class="flag ikitai">行きたい</span>
+    </div>
+    <p style="margin-top:14px"><strong>おすすめ</strong>＝特におすすめの店、<strong>行った</strong>＝実際に足を運んだ店、<strong>行きたい</strong>＝次に狙っている店、です。</p>
+    <p>各エリアの店一覧は、この順番で並んでいます。</p>
+    <div class="order-flow" aria-label="並び順：おすすめ、行った、行きたい、その他の順">
+      <span class="step">おすすめ</span><span class="arr" aria-hidden="true">→</span>
+      <span class="step">行った</span><span class="arr" aria-hidden="true">→</span>
+      <span class="step">行きたい</span><span class="arr" aria-hidden="true">→</span>
+      <span class="step">その他</span>
+    </div>
+    <p class="soft">迷ったら、まず上のおすすめ・行ったの店からチェックするのが近道です。</p>
+  </section>
+
+  <section class="card" id="osusume">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">4</span><h2>おすすめ特集の使い方</h2></div>
+    <p>ページ上部の特集<strong>「酒呑童子のおすすめ」</strong>には、編集長イチオシの店を集めています。最初は一部だけ表示されるので、「もっと見る」で開いてください。</p>
+    <div class="callout">特集の中の<strong>店を押すと、その店の詳細カードへそのまま移動</strong>します。エリアをまたいでおすすめだけを拾い読みしたいときに便利です。</div>
+  </section>
+
+  <section class="card" id="kokoiko">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">5</span><h2>「ここ行こッ！」ボタン</h2></div>
+    <p>気になる店が見つかったら、各店のカードにある<strong>「ここ行こッ！」</strong>ボタンを押してください。</p>
+    <p><strong>X・LINE・メール</strong>で、その店に誘うメッセージを送れます。飲み仲間へのお誘いはこれひとつでOKです。</p>
+    <div aria-hidden="true">
+      <span class="big-btn-demo">ここ行こッ！</span>
+      <div class="share-btns">
+        <span class="share-chip"><span class="swatch" style="background:#000"></span>Xで送る</span>
+        <span class="share-chip"><span class="swatch" style="background:#06c755"></span>LINEで送る</span>
+        <span class="share-chip"><span class="swatch" style="background:#ff8a00"></span>メールで送る</span>
+      </div>
+    </div>
+    <div class="callout">受け取った人がメッセージ内の<strong>リンクを開くと、その店のカードが直接表示</strong>されます。「どの店だっけ？」と探し直す手間はありません。</div>
+  </section>
+
+  <section class="card" id="detail">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">6</span><h2>店の詳しい情報を見る</h2></div>
+    <p>各店のカードには、外部サイトへのボタンがあります。口コミや写真、場所をしっかり確認したいときはこちらからどうぞ。</p>
+    <div class="link-btns" aria-hidden="true">
+      <span class="link-chip">食べログで見る</span>
+      <span class="link-chip">Googleマップで見る</span>
+    </div>
+    <p style="margin-top:12px"><strong>食べログ</strong>ではメニューや口コミを、<strong>Googleマップ</strong>では場所や行き方を確認できます。</p>
+  </section>
+
+  <section class="card caution" id="caution">
+    <div class="sec-head"><span class="sec-num" aria-hidden="true">7</span><h2>行く前に（大事な注意書き）</h2></div>
+    <ul>
+      <li><strong>価格・営業時間は変わることがあります。</strong>掲載情報は各カードに記載時点のものです。</li>
+      <li>来店前に、<strong>公式情報や店舗への確認</strong>をお願いします。</li>
+      <li>税抜・税込の表記が混ざる場合があります。食い違うものは「要確認」と明記しています。</li>
+    </ul>
+    <p class="soft">せっかく行ったのに閉まっていた…とならないよう、出発前のひと確認がおすすめです。</p>
+  </section>
+
+  <div class="back-area">
+    <a class="back-btn" href="https://thedivinearc-ai.github.io/shutendoji/">
+      <span aria-hidden="true">🍺</span> 酒呑童子の生息地へ戻る
+    </a>
+    <p class="back-sub">ガイド本体（店一覧）へ戻ります</p>
+  </div>
+
+  <footer>
+    <span class="updated">更新時刻：2026/12/04 03:32</span>
+    <p>Since 2026/11/30 10:48 ／ Web公開：2026/11/30</p>
+    <p>酒呑童子の生息地 ヘルプ</p>
+  </footer>
+
+</div>
+</body>
+</html>
