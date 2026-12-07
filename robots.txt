@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shutendoji-sake-note.web.app/sitemap.xml
+Sitemap: https://thedivinearc-ai.github.io/shutendoji/sitemap.xml
